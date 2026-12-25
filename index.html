@@ -2,7 +2,7 @@
 <html lang="zh-TW">
 <head>
   <meta charset="utf-8">
-  <title>2025 - 2026 演唱會年曆</title>
+  <title>2025 - 2026 演唱會紀錄</title>
 
   <style>
     body {
@@ -12,50 +12,97 @@
       background-attachment: fixed;
       background-position: center;
       background-size: cover;
-      font-family: Arial, sans-serif;
-      text-align: center;
-      color: #222222;
+      font-family: Arial, "Noto Sans TC", sans-serif;
+      margin: 0;
+      padding: 40px 16px 60px 16px;
+      color: #ffffff;
     }
 
     h1 {
-      margin-top: 40px;
-      letter-spacing: 3px;
-    }
-
-    table {
-      margin: 20px auto 50px auto;
-      border-collapse: separate;
-      border-spacing: 15px;
-    }
-
-    td {
-      width: 160px;
-      height: 160px;
-      border: 1px solid #333333;
-      border-radius: 10px;
-      background-color: rgba(255, 255, 255, 0.35);
-      vertical-align: middle;
-      font-weight: bold;
-    }
-
-    td img {
-      width: 120px;
-      height: 120px;
-      object-fit: cover;
-      border-radius: 8px;
-      display: block;
-      margin: 6px auto 0 auto;
-    }
-
-    a {
-      color: #111111;
-      text-decoration: none;
+      text-align: center;
+      color: #ffffff;
+      font-size: 46px;
+      font-weight: 900;
+      max-width: 760px;
+      margin: 0 auto 16px auto;
+      padding: 8px 0;
+      letter-spacing: 4px;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
     }
 
     marquee {
-      background-color: rgba(255, 255, 255, 0.6);
+      display: block;
+      max-width: 760px;
+      margin: 0 auto 12px auto;
+      color: #ffffff;
+      font-size: 20px;
+      font-weight: 900;
       padding: 6px 0;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+    }
+
+    .hint {
+      text-align: center;
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: bold;
+      margin: 0 auto 24px auto;
+      max-width: 760px;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+    }
+
+    .list {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .concert-card {
+      display: block;
+      position: relative;
+      height: 220px;
       margin-bottom: 20px;
+      border-radius: 12px;
+      overflow: hidden;
+      text-decoration: none;
+      color: #ffffff;
+      border: none;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+      background-color: #222222;
+      background-size: cover;
+      background-position: center 20%;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .concert-card:hover {
+      transform: scale(1.03);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+      z-index: 2;
+    }
+
+    .card-inner {
+      position: relative;
+      z-index: 1;
+      height: 100%;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .date {
+      font-size: 20px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      white-space: nowrap;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
+    }
+
+    .name {
+      font-size: 20px;
+      font-weight: bold;
+      text-align: right;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
     }
   </style>
 </head>
@@ -63,101 +110,80 @@
 <body>
 
   <h1>CONCERT ARCHIVE</h1>
-  <p>2025 &amp; 2026 演唱會年曆（點圖片可看影片）</p>
 
-  <marquee direction="right" height="28" scrollamount="5">
-    2025 - 2026 LIVE LOG · TAIPEI · SEOUL · KAOHSIUNG
+  <marquee direction="right" height="34" scrollamount="4">
+    2025 - 2026 LIVE LOG×TAEYEON ·TWICE · BABYMONSTER ·IVE
   </marquee>
 
-  <!-- 2025 年曆 (4x3) -->
-  <h2>2025</h2>
-  <table>
-    <tr>
-      <td>JAN</td>
-      <td>FEB</td>
-      <td>
-        MAR<br>
-        <a href="https://youtu.be/vS_Levu14W8" target="_blank">
-          <img src="https://static.timable.com/image_6f746b3a-a718-4213-a5e4-d8fa90cbd175.webp" alt="2025.3.16">
-        </a>
-        <small>3.16 THE TENSE</small>
-      </td>
-      <td>APR</td>
-    </tr>
-    <tr>
-      <td>MAY</td>
-      <td>JUN</td>
-      <td>
-        JUL<br>
-        <a href="https://youtu.be/c78VFqR7Fvs" target="_blank">
-          <img src="https://i.kfs.io/playlist/global/78496175v1/cropresize/600x600.jpg" alt="2025.7.19">
-        </a>
-        <small>7.19 THIS IS FOR</small>
-      </td>
-      <td>AUG</td>
-    </tr>
-    <tr>
-      <td>SEP</td>
-      <td>OCT</td>
-      <td>
-        NOV<br>
-        <a href="https://youtu.be/xrddjorAc1Q" target="_blank">
-          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGq3wusbEO_o-tLCea9DcX7v0LDu91o6B06O5dNtT-TA&s=10" alt="2025.11.22">
-        </a>
-        <small>11.22 THIS IS FOR</small>
-      </td>
-      <td>DEC</td>
-    </tr>
-  </table>
+  <p class="hint">點擊圖片可看影片</p>
 
-  <!-- 2026 年曆 (4x3) -->
-  <h2>2026</h2>
-  <table>
-    <tr>
-      <td>
-        JAN<br>
-        <a href="https://youtu.be/50LwjdMk0Zc" target="_blank">
-          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8SPL3eTjx0vMeIVXCehmzAcrWvUbQDiZkH0nBraW3qQ&s=10" alt="2026.1.3">
-        </a>
-        <small>1.3 LOVE MONSTERS</small>
-      </td>
-      <td>FEB</td>
-      <td>
-        MAR<br>
-        <a href="https://youtu.be/dglJwRbEeBo" target="_blank">
-          <img src="https://pbs.twimg.com/media/HZWcPk1WYAA3eET?format=jpg&name=large" alt="2026.3.22">
-        </a>
-        <small>3.22 THIS IS FOR</small>
-      </td>
-      <td>APR</td>
-    </tr>
-    <tr>
-      <td>MAY</td>
-      <td>JUN</td>
-      <td>JUL</td>
-      <td>AUG</td>
-    </tr>
-    <tr>
-      <td>
-        SEP<br>
-        <a href="https://youtube.com/shorts/Nz9GSyvYnFQ" target="_blank">
-          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS635Jngp7aOnavzSo8YeKo3fx0uuRRICrDY9FyAbfaRHABEncvLWItyCbg&s=10" alt="2026.9.11">
-        </a>
-        <small>9.11 / 9.12 / 9.13</small>
-      </td>
-      <td>OCT</td>
-      <td>NOV</td>
-      <td>DEC</td>
-    </tr>
-  </table>
+  <div class="list">
 
-  <!-- 9月三場完整連結 -->
-  <h3>2026 年 9 月 SHOW WHAT I AM - Taipei</h3>
-  <p>
-    <a href="https://youtube.com/shorts/Nz9GSyvYnFQ" target="_blank">9.11 影片</a> ｜
-    <a href="https://youtu.be/MM3w-ZCacus" target="_blank">9.12 影片</a> ｜
-    <a href="https://youtube.com/shorts/U0CF1p1TXrI" target="_blank">9.13 影片</a>
-  </p>
+    <a class="concert-card" href="https://youtu.be/vS_Levu14W8" target="_blank"
+       style="background-image: url('https://megapx-assets.dcard.tw/images/0ae03e36-0bf6-4065-8dcf-c463d5916177/1280.jpeg');">
+      <div class="card-inner">
+        <span class="date">2025.03.16</span>
+        <span class="name">THE TENSE-Taipei</span>
+      </div>
+    </a>
+
+    <a class="concert-card" href="https://youtu.be/c78VFqR7Fvs" target="_blank"
+       style="background-image: url('https://www.kpopdays.com/wp-content/uploads/2025/07/TW10.jpg');">
+      <div class="card-inner">
+        <span class="date">2025.07.19</span>
+        <span class="name">THIS IS FOR-Seoul</span>
+      </div>
+    </a>
+
+    <a class="concert-card" href="https://youtu.be/xrddjorAc1Q" target="_blank"
+       style="background-image: url('https://a.ksd-i.com/a/2025-09-12/159696-1040297.jpg'); background-position: center 55%;">
+      <div class="card-inner">
+        <span class="date">2025.11.22</span>
+        <span class="name">THIS IS FOR-Kaohsiung</span>
+      </div>
+    </a>
+
+    <a class="concert-card" href="https://youtu.be/50LwjdMk0Zc" target="_blank"
+       style="background-image: url('https://res.klook.com/image/upload/fl_lossy.progressive,w_1200,h_630,c_fill,q_85/v1742273741/events_admin/xtomiu4nux3iclddein6.jpg');">
+      <div class="card-inner">
+        <span class="date">2026.01.03</span>
+        <span class="name">LOVE MONSTERS-Taipei</span>
+      </div>
+    </a>
+
+    <a class="concert-card" href="https://youtu.be/dglJwRbEeBo" target="_blank"
+       style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4NKI8_Ctt2UK1CAEgKY25cfJnmzQe5sQs0nVuQTIuU4StK55zzohz-3U&s=10'); background-position: center 45%;">
+      <div class="card-inner">
+        <span class="date">2026.03.22</span>
+        <span class="name">THIS IS FOR-Taipei</span>
+      </div>
+    </a>
+
+    <a class="concert-card" href="https://youtube.com/shorts/Nz9GSyvYnFQ" target="_blank"
+       style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgNC5BxacrcsCCkEqBSsVaGtljH7rRH9sy7yyotk-k5EYINFIyLEvM_fc&s=10');">
+      <div class="card-inner">
+        <span class="date">2026.09.11</span>
+        <span class="name">SHOW WHAT I AM-Taipei</span>
+      </div>
+    </a>
+
+    <a class="concert-card" href="https://youtu.be/MM3w-ZCacus" target="_blank"
+       style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6bqmVIFlcERta7YHRbns0QvT8Ejh_REPRcq6uCZmiQWObfhp1sNgO23J4&s=10');">
+      <div class="card-inner">
+        <span class="date">2026.09.12</span>
+        <span class="name">SHOW WHAT I AM-Taipei</span>
+      </div>
+    </a>
+
+    <a class="concert-card" href="https://youtube.com/shorts/U0CF1p1TXrI" target="_blank"
+       style="background-image: url('https://wimg.heraldcorp.com/news/cms/2025/11/03/news-p.v1.20251103.0c685471ea274afd9bd2df0ed6bcfe4b_P1.jpeg'); background-position: center 45%;">
+      <div class="card-inner">
+        <span class="date">2026.09.13</span>
+        <span class="name">SHOW WHAT I AM-Taipei</span>
+      </div>
+    </a>
+
+  </div>
 
 </body>
 </html>
